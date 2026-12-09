@@ -1,0 +1,21 @@
+name: Suite
+parallel: tests
+configFailurePolicy: skip
+tests:
+  - name: ChromeTest
+  parallel: tests
+  classes:
+    - testScripts.PurchaseTest
+    - testScripts.CartTest
+    - testScripts.WishlistTest
+    - testScripts.AddressTest
+
+  - name: EdgeTest
+  parallel: tests
+  parameters: { browser: Edge }
+  classes:
+    - testScripts.PurchaseTest
+    - testScripts.CartTest
+    - testScripts.WishlistTest
+    - testScripts.AddressTest
+

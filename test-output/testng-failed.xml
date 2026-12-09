@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="testScripts.AddressTest">
+        <methods>
+          <include name="updateToAddressTest"/>
+          <include name="closeBrowser"/>
+          <include name="addToAddressTest"/>
+          <include name="loginToDWS"/>
+          <include name="removeToAddressTest"/>
+          <include name="openBrowser"/>
+          <include name="logoutFromDWS"/>
+        </methods>
+      </class> <!-- testScripts.AddressTest -->
+      <class name="testScripts.CartTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="removeFromCartTest"/>
+          <include name="updateProductCountTest"/>
+          <include name="addToCartTest"/>
+          <include name="loginToDWS"/>
+          <include name="openBrowser"/>
+          <include name="logoutFromDWS"/>
+        </methods>
+      </class> <!-- testScripts.CartTest -->
+      <class name="testScripts.WishlistTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="addToCartFromWishlistTest"/>
+          <include name="addToWishlistTest"/>
+          <include name="loginToDWS"/>
+          <include name="openBrowser"/>
+          <include name="removeFromWishlistTest"/>
+          <include name="updateProductCountTest"/>
+          <include name="logoutFromDWS"/>
+        </methods>
+      </class> <!-- testScripts.WishlistTest -->
+      <class name="testScripts.PurchaseTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="purchaseProductViaCC"/>
+          <include name="loginToDWS"/>
+          <include name="openBrowser"/>
+          <include name="purchaseProductViaCOD"/>
+          <include name="logoutFromDWS"/>
+        </methods>
+      </class> <!-- testScripts.PurchaseTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
